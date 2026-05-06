@@ -1,4 +1,4 @@
-📚 Study Flow
+##📚 Study Flow
 
 Study Flow is a simple and smart task manager designed to help students stay organized, focused, and stress-free 🎯
 
